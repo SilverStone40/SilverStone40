@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm SilverStone40 ⌨️
 
-<!--
-**SilverStone40/SilverStone40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer who is into vinyl records
 
-Here are some ideas to get you started:
+> Greetings — Platform engineer | Swift & iOS | native Indonesian, learning Arabic | violin 🌙 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Curious about
+
+- APIs
+- open source
+
+### Spoken languages
+
+- Learning German
+
+### When I'm not coding
+
+- Loves board games and manga
+- Happiest with a coffee and a blank page
+
+### Things I build with
+
+- Perl, Julia, Python & SQL, Rust & Linux, TypeScript, C, Swift & iOS
+
+### About me
+
+- 💬 Ask me about CSS
+- 🌱 Learning Korean and Slovak
